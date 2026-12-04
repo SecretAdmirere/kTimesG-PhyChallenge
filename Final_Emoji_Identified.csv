@@ -1,0 +1,520 @@
+order_mode,1 · in-out A B
+position,draw_order,pair_n,side,unicode,glyph,name,relabelled,hidden,paired_with
+1,1,8,A,1F443,u1F443.0,"nose",0,0,
+2,2,8,B,1F468-1F3FC-200D-2696-FE0F,u1F468_u2696.2,"man judge: medium-light skin tone",0,0,
+3,3,9,A,1F645-1F3FC-200D-2640-FE0F,u1F645.2.W,"woman gesturing NO: medium-light skin tone",0,0,
+4,4,9,B,1F9D1-1F3FB-200D-1F692,u1F9D1_u1F692.1,"firefighter: light skin tone",0,0,
+5,5,10,A,1F646-1F3FB-200D-2642-FE0F,u1F646.1.M,"man gesturing OK: light skin tone",0,0,
+6,6,10,B,1F468-1F3FB-200D-1F9AF,u1F468_u1F9AF.1,"man with white cane: light skin tone",0,0,
+7,7,11,A,1F646-1F3FE-200D-2640-FE0F,u1F646.4.W,"woman gesturing OK: medium-dark skin tone",0,0,
+8,8,11,B,1F64B-1F3FE,u1F64B.4,"person raising hand: medium-dark skin tone",0,0,
+9,9,12,A,1F9D1-1F3FC-200D-1F430-200D-1F9D1-1F3FE,u1F9D1.u1F430.2.L+u1F9D1.u1F430.4.R,"people with bunny ears: medium-light skin tone, medium-dark skin tone",0,0,
+10,10,12,B,1F3CB-1F3FD-200D-2640-FE0F,u1F3CB.3.W,"woman lifting weights: medium skin tone",0,0,
+11,11,13,A,261D-1F3FF,u261D.5,"index pointing up: dark skin tone",0,0,
+12,12,13,B,1F6B5-1F3FB,u1F6B5.1,"person mountain biking: light skin tone",0,0,
+13,13,14,A,1F468-1F3FE-200D-1F9B2,u1F468_u1F9B2.4,"man: medium-dark skin tone, bald",0,0,
+14,14,14,B,1F6B6-1F3FF-200D-2640-FE0F-200D-27A1-FE0F,u1F6B6.5.W.u27A1,"woman walking: dark skin tone, facing right",0,0,
+15,15,15,A,1F475,u1F475.0,"old woman",0,0,
+16,16,15,B,1F478-1F3FB,u1F478.1,"princess: light skin tone",0,0,
+17,17,16,A,1F469-1F3FC-200D-2696-FE0F,u1F469_u2696.2,"woman judge: medium-light skin tone",0,0,
+18,18,16,B,1F448-1F3FB,u1F448.1,"backhand index pointing left: light skin tone",0,0,
+19,19,17,A,1F44B-1F3FE,u1F44B.4,"waving hand: medium-dark skin tone",0,0,
+20,20,17,B,1F487-1F3FC-200D-2640-FE0F,u1F487.2.W,"woman getting haircut: medium-light skin tone",0,0,
+21,21,18,A,1F9B6-1F3FE,u1F9B6.4,"foot: medium-dark skin tone",0,0,
+22,22,18,B,1F9D1-1F3FF-200D-1F9B0,u1F9D1_u1F9B0.5,"person: dark skin tone, red hair",0,0,
+23,23,19,A,1F468-1F3FE-200D-2695-FE0F,u1F468_u2695.4,"man health worker: medium-dark skin tone",0,0,
+24,24,19,B,1F9DB,u1F9DB.0,"vampire",0,0,
+25,25,20,A,1F64E-200D-2642-FE0F,u1F64E.0.M,"man pouting",0,0,
+26,26,20,B,1F64E-1F3FE,u1F64E.4,"person pouting: medium-dark skin tone",0,0,
+27,27,21,A,1F469-200D-1F527,u1F469_u1F527.0,"woman mechanic",0,0,
+28,28,21,B,1F4A4,u1F4A4,"ZZZ",0,0,
+29,29,22,A,1F595,u1F595.0,"middle finger",0,0,
+30,30,22,B,26F9-1F3FB-FE0F-200D-2640-FE0F,u26F9.1.W,"u26F9.1.W",0,0,
+31,31,23,A,1F6B6-1F3FD-200D-2642-FE0F-200D-27A1-FE0F,u1F6B6.3.M.u27A1,"man walking: medium skin tone, facing right",0,0,
+32,32,23,B,1F926-1F3FC-200D-2640-FE0F,u1F926.2.W,"woman facepalming: medium-light skin tone",0,0,
+33,33,24,A,1F64D-200D-2642-FE0F,u1F64D.0.M,"man frowning",0,0,
+34,34,24,B,1F44D-1F3FC,u1F44D.2,"thumbs up: medium-light skin tone",0,0,
+35,35,25,A,1F9CF-1F3FE-200D-2642-FE0F,u1F9CF.4.M,"deaf man: medium-dark skin tone",0,0,
+36,36,25,B,1F9D1-1F3FF-200D-1F3EB,u1F9D1_u1F3EB.5,"teacher: dark skin tone",0,0,
+37,37,26,A,1F9D1-1F3FE-200D-1F4BB,u1F9D1_u1F4BB.4,"technologist: medium-dark skin tone",0,0,
+38,38,26,B,2753,u2753,"red question mark",0,0,
+39,39,27,A,1F469-1F3FF-200D-1F4BC,u1F469_u1F4BC.5,"woman office worker: dark skin tone",0,0,
+40,40,27,B,1F9D1-1F3FC-200D-2695-FE0F,u1F9D1_u2695.2,"health worker: medium-light skin tone",0,0,
+41,41,28,A,1F9D7-1F3FF-200D-2640-FE0F,u1F9D7.5.W,"woman climbing: dark skin tone",0,0,
+42,42,28,B,1F469-200D-1F692,u1F469_u1F692.0,"woman firefighter",0,0,
+43,43,29,A,270A-1F3FC,u270A.2,"raised fist: medium-light skin tone",0,0,
+44,44,29,B,1F9D1-1F3FF-200D-1F9BD,u1F9D1_u1F9BD.5,"person in manual wheelchair: dark skin tone",0,0,
+45,45,30,A,1F9DD-1F3FD-200D-2642-FE0F,u1F9DD.3.M,"man elf: medium skin tone",0,0,
+46,46,30,B,1F487-200D-2642-FE0F,u1F487.0.M,"man getting haircut",0,0,
+47,47,31,A,1FAF5-1F3FD,u1FAF5.3,"index pointing at the viewer: medium skin tone",0,0,
+48,48,31,B,1F511,u1F511,"key",0,0,
+49,49,32,A,1F937-1F3FD,u1F937.3,"person shrugging: medium skin tone",0,0,
+50,50,32,B,1F609,u1F609,"winking face",0,0,
+51,51,33,A,1F575-1F3FF-200D-2640-FE0F,u1F575.5.W,"woman detective: dark skin tone",0,0,
+52,52,33,B,1F468-1F3FF-200D-1F430-200D-1F468-1F3FE,u1F468.u1F430.5.L+u1F468.u1F430.4.R,"men with bunny ears: dark skin tone, medium-dark skin tone",0,0,
+53,53,34,A,1F385-1F3FB,u1F385.1,"Santa Claus: light skin tone",0,0,
+54,54,34,B,1F918,u1F918.0,"sign of the horns",0,0,
+55,55,35,A,1F470-1F3FB-200D-2640-FE0F,u1F470.1.W,"woman with veil: light skin tone",0,0,
+56,56,35,B,1F645-1F3FE-200D-2642-FE0F,u1F645.4.M,"man gesturing NO: medium-dark skin tone",0,0,
+57,57,36,A,1F926-1F3FE,u1F926.4,"person facepalming: medium-dark skin tone",0,0,
+58,58,36,B,1F6B6-1F3FD-200D-27A1-FE0F,u1F6B6.3.u27A1,"person walking: medium skin tone, facing right",0,0,
+59,59,37,A,1F471-1F3FC-200D-2640-FE0F,u1F471.2.W,"woman: medium-light skin tone, blond hair",0,0,
+60,60,37,B,1F9D6-200D-2642-FE0F,u1F9D6.0.M,"man in steamy room",0,0,
+61,61,38,A,1F469-1F3FB-200D-1F9AF-200D-27A1-FE0F,u1F469_u1F9AF.1.u27A1,"woman with white cane: light skin tone, facing right",0,0,
+62,62,38,B,1F934-1F3FD,u1F934.3,"prince: medium skin tone",0,0,
+63,63,39,A,1F3CB-1F3FE,u1F3CB.4,"person lifting weights: medium-dark skin tone",0,0,
+64,64,39,B,1F90C-1F3FE,u1F90C.4,"pinched fingers: medium-dark skin tone",0,0,
+65,65,40,A,1F468-200D-1F680,u1F468_u1F680.0,"man astronaut",0,0,
+66,66,40,B,1F619,u1F619,"kissing face with smiling eyes",0,0,
+67,67,41,A,1F469-1F3FE-200D-1F373,u1F469_u1F373.4,"woman cook: medium-dark skin tone",0,0,
+68,68,41,B,1F468-1F3FC-200D-1F3EB,u1F468_u1F3EB.2,"man teacher: medium-light skin tone",0,0,
+69,69,42,A,270C-1F3FF,u270C.5,"victory hand: dark skin tone",0,0,
+70,70,42,B,1F469-1F3FC-200D-1F52C,u1F469_u1F52C.2,"woman scientist: medium-light skin tone",0,0,
+71,71,43,A,1F596-1F3FE,u1F596.4,"vulcan salute: medium-dark skin tone",0,0,
+72,72,43,B,1F468-1F3FC-200D-1F3A8,u1F468_u1F3A8.2,"man artist: medium-light skin tone",0,0,
+73,73,44,A,1F487,u1F487.0,"person getting haircut",0,0,
+74,74,44,B,1F44C-1F3FE,u1F44C.4,"OK hand: medium-dark skin tone",0,0,
+75,75,45,A,1F6A3-1F3FB,u1F6A3.1,"person rowing boat: light skin tone",0,0,
+76,76,45,B,1F9B8-1F3FC,u1F9B8.2,"superhero: medium-light skin tone",0,0,
+77,77,46,A,1F9DC-1F3FE-200D-2640-FE0F,u1F9DC.4.W,"mermaid: medium-dark skin tone",0,0,
+78,78,46,B,26F9-1F3FC-FE0F,u26F9.2,"person bouncing ball: medium-light skin tone",0,0,
+79,79,47,A,1FAC3-1F3FB,u1FAC3.1,"pregnant man: light skin tone",0,0,
+80,80,47,B,1F468-1F3FE-200D-1F33E,u1F468_u1F33E.4,"man farmer: medium-dark skin tone",0,0,
+81,81,48,A,1FAE1,u1FAE1,"saluting face",0,0,
+82,82,48,B,1F9D6-1F3FB,u1F9D6.1,"person in steamy room: light skin tone",0,0,
+83,83,49,A,1F930-1F3FC,u1F930.2,"pregnant woman: medium-light skin tone",0,0,
+84,84,49,B,1FAF3,u1FAF3.0,"palm down hand",0,0,
+85,85,50,A,1F6A3-1F3FC-200D-2640-FE0F,u1F6A3.2.W,"woman rowing boat: medium-light skin tone",0,0,
+86,86,50,B,1F9D1-1F3FE-200D-1F393,u1F9D1_u1F393.4,"student: medium-dark skin tone",0,0,
+87,87,51,A,1F468-1F3FB-200D-1F9B3,u1F468_u1F9B3.1,"man: light skin tone, white hair",0,0,
+88,88,51,B,1F9DE-200D-2640-FE0F,u1F9DE.W,"woman genie",0,0,
+89,89,52,A,1F46E-1F3FD,u1F46E.3,"police officer: medium skin tone",0,0,
+90,90,52,B,26A0-FE0F,u26A0,"warning",0,0,
+91,91,53,A,1F3C3-1F3FD,u1F3C3.3,"person running: medium skin tone",0,0,
+92,92,53,B,1F62A,u1F62A,"sleepy face",0,0,
+93,93,54,A,1F469-1F3FD-200D-1F9BD-200D-27A1-FE0F,u1F469_u1F9BD.3.u27A1,"woman in manual wheelchair: medium skin tone, facing right",0,0,
+94,94,54,B,1F471-1F3FF-200D-2642-FE0F,u1F471.5.M,"man: dark skin tone, blond hair",0,0,
+95,95,55,A,2764-FE0F-200D-1FA79,u2764_u1FA79,"mending heart",0,0,
+96,96,55,B,1F9E9,u1F9E9,"puzzle piece",0,0,
+97,97,56,A,1F469-1F3FC-200D-1F393,u1F469_u1F393.2,"woman student: medium-light skin tone",0,0,
+98,98,56,B,1F931-1F3FC,u1F931.2,"breast-feeding: medium-light skin tone",0,0,
+99,99,57,A,1F3CC-1F3FC,u1F3CC.2,"person golfing: medium-light skin tone",0,0,
+100,100,57,B,1F477-1F3FF-200D-2642-FE0F,u1F477.5.M,"man construction worker: dark skin tone",0,0,
+101,101,58,A,1F9DE,u1F9DE,"genie",0,0,
+102,102,58,B,1F933-1F3FC,u1F933.2,"selfie: medium-light skin tone",0,0,
+103,103,59,A,1F9CD-1F3FC,u1F9CD.2,"person standing: medium-light skin tone",0,0,
+104,104,59,B,1F647-1F3FD,u1F647.3,"person bowing: medium skin tone",0,0,
+105,105,60,A,1F9D2-1F3FF,u1F9D2.5,"child: dark skin tone",0,0,
+106,106,60,B,1F469-1F3FB-200D-2695-FE0F,u1F469_u2695.1,"woman health worker: light skin tone",0,0,
+107,107,61,A,1F470-1F3FE-200D-2642-FE0F,u1F470.4.M,"man with veil: medium-dark skin tone",0,0,
+108,108,61,B,1F473,u1F473.0,"person wearing turban",0,0,
+109,109,62,A,1F6A3-200D-2642-FE0F,u1F6A3.0.M,"man rowing boat",0,0,
+110,110,62,B,1F6B4-1F3FB-200D-2640-FE0F,u1F6B4.1.W,"woman biking: light skin tone",0,0,
+111,111,63,A,1F469-1F3FE-200D-1F9BC-200D-27A1-FE0F,u1F469_u1F9BC.4.u27A1,"woman in motorized wheelchair: medium-dark skin tone, facing right",0,0,
+112,112,63,B,1F486-200D-2640-FE0F,u1F486.0.W,"woman getting massage",0,0,
+113,113,64,A,1F647-1F3FD-200D-2640-FE0F,u1F647.3.W,"woman bowing: medium skin tone",0,0,
+114,114,64,B,1F468-1F3FC-200D-1F37C,u1F468_u1F37C.2,"man feeding baby: medium-light skin tone",0,0,
+115,115,65,A,1F632,u1F632,"astonished face",0,0,
+116,116,65,B,1F91E-1F3FF,u1F91E.5,"crossed fingers: dark skin tone",0,0,
+117,117,66,A,1F3CA-1F3FD-200D-2640-FE0F,u1F3CA.3.W,"woman swimming: medium skin tone",0,0,
+118,118,66,B,1F9DD-1F3FE,u1F9DD.4,"elf: medium-dark skin tone",0,0,
+119,119,67,A,1F91C-1F3FB,u1F91C.1,"right-facing fist: light skin tone",0,0,
+120,120,67,B,1F468-1F3FE-200D-1F52C,u1F468_u1F52C.4,"man scientist: medium-dark skin tone",0,0,
+121,121,68,A,1F483-1F3FF,u1F483.5,"woman dancing: dark skin tone",0,0,
+122,122,68,B,1F92E,u1F92E,"face vomiting",0,0,
+123,123,69,A,1F47F,u1F47F,"angry face with horns",0,0,
+124,124,69,B,1F62F,u1F62F,"hushed face",0,0,
+125,125,70,A,1F64C-1F3FF,u1F64C.5,"raising hands: dark skin tone",0,0,
+126,126,70,B,1F9D1-1F3FB-200D-1F9BD-200D-27A1-FE0F,u1F9D1_u1F9BD.1.u27A1,"person in manual wheelchair: light skin tone, facing right",0,0,
+127,127,71,A,1F9D4-1F3FF,u1F9D4.5,"person: dark skin tone, beard",0,0,
+128,128,71,B,1F932-1F3FB,u1F932.1,"palms up together: light skin tone",0,0,
+129,129,72,A,1F3CB-200D-2642-FE0F,u1F3CB.0.M,"u1F3CB.0.M",0,0,
+130,130,72,B,1F9B9-1F3FE-200D-2640-FE0F,u1F9B9.4.W,"woman supervillain: medium-dark skin tone",0,0,
+131,131,73,A,1F6B6-1F3FE-200D-2640-FE0F,u1F6B6.4.W,"woman walking: medium-dark skin tone",0,0,
+132,132,73,B,1F3C3-1F3FB-200D-27A1-FE0F,u1F3C3.1.u27A1,"person running: light skin tone, facing right",0,0,
+133,133,74,A,1F9CE-200D-2642-FE0F-200D-27A1-FE0F,u1F9CE.0.M.u27A1,"man kneeling: facing right",0,0,
+134,134,74,B,1F9DC-1F3FE,u1F9DC.4,"merperson: medium-dark skin tone",0,0,
+135,135,75,A,1F3CC-1F3FB-200D-2642-FE0F,u1F3CC.1.M,"man golfing: light skin tone",0,0,
+136,136,75,B,1F469-200D-1F3A4,u1F469_u1F3A4.0,"woman singer",0,0,
+137,137,76,A,1F9CE-1F3FC-200D-2640-FE0F-200D-27A1-FE0F,u1F9CE.2.W.u27A1,"woman kneeling: medium-light skin tone, facing right",0,0,
+138,138,76,B,1F64B-1F3FC-200D-2640-FE0F,u1F64B.2.W,"woman raising hand: medium-light skin tone",0,0,
+139,139,77,A,1F486-1F3FD-200D-2642-FE0F,u1F486.3.M,"man getting massage: medium skin tone",0,0,
+140,140,77,B,1F9D1-1F3FF-200D-1F4BC,u1F9D1_u1F4BC.5,"office worker: dark skin tone",0,0,
+141,141,78,A,270D,u270D.0,"writing hand",0,0,
+142,142,78,B,1F9D9-200D-2642-FE0F,u1F9D9.0.M,"man mage",0,0,
+143,143,79,A,1F473-200D-2640-FE0F,u1F473.0.W,"woman wearing turban",0,0,
+144,144,79,B,1F628,u1F628,"fearful face",0,0,
+145,145,80,A,1F446-1F3FF,u1F446.5,"backhand index pointing up: dark skin tone",0,0,
+146,146,80,B,1F4AA-1F3FB,u1F4AA.1,"flexed biceps: light skin tone",0,0,
+147,147,81,A,1FAF2-1F3FB,u1FAF2.1,"leftwards hand: light skin tone",0,0,
+148,148,81,B,1F575-1F3FB,u1F575.1,"detective: light skin tone",0,0,
+149,149,82,A,1F90F-1F3FB,u1F90F.1,"pinching hand: light skin tone",0,0,
+150,150,82,B,1F469-1F3FD-200D-1F9B3,u1F469_u1F9B3.3,"woman: medium skin tone, white hair",0,0,
+151,151,83,A,1F6B6-1F3FC-200D-2642-FE0F,u1F6B6.2.M,"man walking: medium-light skin tone",0,0,
+152,152,83,B,1F469-1F3FC-200D-1F37C,u1F469_u1F37C.2,"woman feeding baby: medium-light skin tone",0,0,
+153,153,84,A,1F469-1F3FF-200D-1F3ED,u1F469_u1F3ED.5,"woman factory worker: dark skin tone",0,0,
+154,154,84,B,1F47C,u1F47C.0,"baby angel",0,0,
+155,155,85,A,1F61E,u1F61E,"disappointed face",0,0,
+156,156,85,B,1F471-1F3FE,u1F471.4,"person: medium-dark skin tone, blond hair",0,0,
+157,157,86,A,1F642,u1F642,"slightly smiling face",0,0,
+158,158,86,B,1F469-1F3FF-200D-1F9BC,u1F469_u1F9BC.5,"woman in motorized wheelchair: dark skin tone",0,0,
+159,159,87,A,1F469-1F3FE,u1F469.4,"woman: medium-dark skin tone",0,0,
+160,160,87,B,1F442-1F3FF,u1F442.5,"ear: dark skin tone",0,0,
+161,161,88,A,1F63A,u1F63A,"grinning cat",0,0,
+162,162,88,B,1F4A1,u1F4A1,"light bulb",0,0,
+163,163,89,A,1F9D1-1F3FB-200D-1F3A4,u1F9D1_u1F3A4.1,"singer: light skin tone",0,0,
+164,164,89,B,1F935-1F3FE-200D-2642-FE0F,u1F935.4.M,"man in tuxedo: medium-dark skin tone",0,0,
+165,165,90,A,1F3C3-1F3FF-200D-2642-FE0F-200D-27A1-FE0F,u1F3C3.5.M.u27A1,"man running: dark skin tone, facing right",0,0,
+166,166,90,B,1F482-1F3FC-200D-2640-FE0F,u1F482.2.W,"woman guard: medium-light skin tone",0,0,
+167,167,91,A,1F3CC-1F3FF-200D-2640-FE0F,u1F3CC.5.W,"woman golfing: dark skin tone",0,0,
+168,168,91,B,1FA99,u1FA99,"coin",0,0,
+169,169,92,A,1FAC4-1F3FC,u1FAC4.2,"pregnant person: medium-light skin tone",0,0,
+170,170,92,B,1F469-1F3FB-200D-1F33E,u1F469_u1F33E.1,"woman farmer: light skin tone",0,0,
+171,171,93,A,2639,u2639,"frowning face",0,0,
+172,172,93,B,1F9B5,u1F9B5.0,"leg",0,0,
+173,173,94,A,1F9D1-1F3FB-200D-1F527,u1F9D1_u1F527.1,"mechanic: light skin tone",0,0,
+174,174,94,B,1F64D-1F3FC-200D-2640-FE0F,u1F64D.2.W,"woman frowning: medium-light skin tone",0,0,
+175,175,95,A,1F9BB-1F3FE,u1F9BB.4,"ear with hearing aid: medium-dark skin tone",0,0,
+176,176,95,B,1F468-1F3FB-200D-1F9AF-200D-27A1-FE0F,u1F468_u1F9AF.1.u27A1,"man with white cane: light skin tone, facing right",0,0,
+177,177,96,A,1F477-1F3FF-200D-2640-FE0F,u1F477.5.W,"woman construction worker: dark skin tone",0,0,
+178,178,96,B,1FAE8,u1FAE8,"shaking face",0,0,
+179,179,97,A,1F91F-1F3FB,u1F91F.1,"love-you gesture: light skin tone",0,0,
+180,180,97,B,1FAF4-1F3FF,u1FAF4.5,"palm up hand: dark skin tone",0,0,
+181,181,98,A,1F9DE-200D-2642-FE0F,u1F9DE.M,"man genie",0,0,
+182,182,98,B,1F64F-1F3FB,u1F64F.1,"folded hands: light skin tone",0,0,
+183,183,99,A,1F937-1F3FB-200D-2642-FE0F,u1F937.1.M,"man shrugging: light skin tone",0,0,
+184,184,99,B,1F9D1-1F3FE-200D-2696-FE0F,u1F9D1_u2696.4,"judge: medium-dark skin tone",0,0,
+185,185,100,A,1FAF8,u1FAF8.0,"rightwards pushing hand",0,0,
+186,186,100,B,1F9D1-1F3FB-200D-1F9B1,u1F9D1_u1F9B1.1,"person: light skin tone, curly hair",0,0,
+187,187,101,A,1F574-1F3FE,u1F574.4,"person in suit levitating: medium-dark skin tone",0,0,
+188,188,101,B,1F466-1F3FE,u1F466.4,"boy: medium-dark skin tone",0,0,
+189,189,102,A,2764-FE0F,u2764,"red heart",0,0,
+190,190,102,B,1F9CF-1F3FE,u1F9CF.4,"deaf person: medium-dark skin tone",0,0,
+191,191,103,A,2620-FE0F,u2620,"skull and crossbones",0,0,
+192,192,103,B,1F645-1F3FC,u1F645.2,"person gesturing NO: medium-light skin tone",0,0,
+193,193,104,A,1F919-1F3FD,u1F919.3,"call me hand: medium skin tone",0,0,
+194,194,104,B,1F497,u1F497,"growing heart",0,0,
+195,195,105,A,1F468-1F3FB-200D-1F9BC-200D-27A1-FE0F,u1F468_u1F9BC.1.u27A1,"man in motorized wheelchair: light skin tone, facing right",0,0,
+196,196,105,B,1F9D1-1F3FB-200D-1FA70,u1F9D1_u1FA70.1,"ballet dancer: light skin tone",0,0,
+197,197,106,A,1F9D1-1F3FE,u1F9D1.4,"person: medium-dark skin tone",0,0,
+198,198,106,B,1F9D1-1F3FB-200D-1F373,u1F9D1_u1F373.1,"cook: light skin tone",0,0,
+199,199,107,A,1F469-1F3FC-200D-1F9B1,u1F469_u1F9B1.2,"woman: medium-light skin tone, curly hair",0,0,
+200,200,107,B,1F3CA-1F3FD-200D-2642-FE0F,u1F3CA.3.M,"man swimming: medium skin tone",0,0,
+201,201,108,A,1F9D9-1F3FF,u1F9D9.5,"mage: dark skin tone",0,0,
+202,202,108,B,1FAF7-1F3FE,u1FAF7.4,"leftwards pushing hand: medium-dark skin tone",0,0,
+203,203,109,A,1F6B4-1F3FB,u1F6B4.1,"person biking: light skin tone",0,0,
+204,204,109,B,1F590-1F3FE,u1F590.4,"hand with fingers splayed: medium-dark skin tone",0,0,
+205,205,110,A,1F3CA-1F3FD,u1F3CA.3,"person swimming: medium skin tone",0,0,
+206,206,110,B,1F482-1F3FB-200D-2642-FE0F,u1F482.1.M,"man guard: light skin tone",0,0,
+207,207,111,A,1F468-200D-1F3A4,u1F468_u1F3A4.0,"man singer",0,0,
+208,208,111,B,1FAF6-1F3FC,u1FAF6.2,"heart hands: medium-light skin tone",0,0,
+209,209,112,A,1F9B9-1F3FC-200D-2642-FE0F,u1F9B9.2.M,"man supervillain: medium-light skin tone",0,0,
+210,210,112,B,1F513,u1F513,"unlocked",0,0,
+211,211,113,A,1F472-1F3FD,u1F472.3,"person with skullcap: medium skin tone",0,0,
+212,212,113,B,1F974,u1F974,"woozy face",0,0,
+213,213,114,A,1F449-1F3FC,u1F449.2,"backhand index pointing right: medium-light skin tone",0,0,
+214,214,114,B,1F9DF-200D-2640-FE0F,u1F9DF.W,"woman zombie",0,0,
+215,215,115,A,1F469-1F3FF-200D-2708-FE0F,u1F469_u2708.5,"woman pilot: dark skin tone",0,0,
+216,216,115,B,1FAF1-1F3FF,u1FAF1.5,"rightwards hand: dark skin tone",0,0,
+217,217,116,A,1F468-1F3FE-200D-2708-FE0F,u1F468_u2708.4,"man pilot: medium-dark skin tone",0,0,
+218,218,116,B,1F620,u1F620,"angry face",0,0,
+219,219,117,A,1F64B-1F3FF-200D-2642-FE0F,u1F64B.5.M,"man raising hand: dark skin tone",0,0,
+220,220,117,B,1F9EE,u1F9EE,"abacus",0,0,
+221,221,118,A,1F639,u1F639,"cat with tears of joy",0,0,
+222,222,118,B,1F575-1F3FE-200D-2642-FE0F,u1F575.4.M,"man detective: medium-dark skin tone",0,0,
+223,223,119,A,1F614,u1F614,"pensive face",0,0,
+224,224,119,B,1F608,u1F608,"smiling face with horns",0,0,
+225,225,120,A,1F9CE-1F3FF-200D-2642-FE0F,u1F9CE.5.M,"man kneeling: dark skin tone",0,0,
+226,226,120,B,1F5A4,u1F5A4,"black heart",0,0,
+227,227,121,A,1F64D-1F3FC,u1F64D.2,"person frowning: medium-light skin tone",0,0,
+228,228,121,B,1F9DB-1F3FB-200D-2642-FE0F,u1F9DB.1.M,"man vampire: light skin tone",0,0,
+229,229,122,A,1F481,u1F481.0,"person tipping hand",0,0,
+230,230,122,B,1F9B8-200D-2642-FE0F,u1F9B8.0.M,"man superhero",0,0,
+231,231,123,A,1F9D1-200D-1F33E,u1F9D1_u1F33E.0,"farmer",0,0,
+232,232,123,B,1FAEA,u1FAEA,"distorted face",0,0,
+233,233,124,A,1F4AD,u1F4AD,"thought balloon",0,0,
+234,234,124,B,1F926-1F3FD-200D-2642-FE0F,u1F926.3.M,"man facepalming: medium skin tone",0,0,
+235,235,125,A,1FAF1-1F3FE-200D-1FAF2-1F3FD,u1FAF1.4.L+u1FAF2.3.R,"handshake: medium-dark skin tone, medium skin tone",0,0,
+236,236,125,B,1F477-1F3FE,u1F477.4,"construction worker: medium-dark skin tone",0,0,
+237,237,126,A,1F979,u1F979,"face holding back tears",0,0,
+238,238,126,B,1F64A,u1F64A,"speak-no-evil monkey",0,0,
+239,239,127,A,1F468-1F3FE-200D-1F373,u1F468_u1F373.4,"man cook: medium-dark skin tone",0,0,
+240,240,127,B,1F3C3-1F3FC-200D-2640-FE0F-200D-27A1-FE0F,u1F3C3.2.W.u27A1,"woman running: medium-light skin tone, facing right",0,0,
+241,241,128,A,1F485,u1F485.0,"nail polish",0,0,
+242,242,128,B,1F9D7-1F3FD-200D-2642-FE0F,u1F9D7.3.M,"man climbing: medium skin tone",0,0,
+243,243,129,A,1F441,u1F441,"eye",0,0,
+244,244,129,B,1F469-1F3FC-200D-1F430-200D-1F469-1F3FD,u1F469.u1F430.2.L+u1F469.u1F430.3.R,"women with bunny ears: medium-light skin tone, medium skin tone",0,0,
+245,245,130,A,1F935,u1F935.0,"person in tuxedo",0,0,
+246,246,130,B,1F6B6-1F3FF,u1F6B6.5,"person walking: dark skin tone",0,0,
+247,247,131,A,1F64E-1F3FB-200D-2640-FE0F,u1F64E.1.W,"woman pouting: light skin tone",0,0,
+248,248,131,B,1FAC5-1F3FF,u1FAC5.5,"person with crown: dark skin tone",0,0,
+249,249,132,A,1F928,u1F928,"face with raised eyebrow",0,0,
+250,250,132,B,1F49D,u1F49D,"heart with ribbon",0,0,
+251,251,133,A,1F977,u1F977.0,"ninja",0,0,
+252,252,133,B,1F9DD-1F3FD-200D-2640-FE0F,u1F9DD.3.W,"woman elf: medium skin tone",0,0,
+253,253,134,A,1F91B,u1F91B.0,"left-facing fist",0,0,
+254,254,134,B,1F9CD-1F3FD-200D-2640-FE0F,u1F9CD.3.W,"woman standing: medium skin tone",0,0,
+255,255,135,A,1F468-1F3FE-200D-1F527,u1F468_u1F527.4,"man mechanic: medium-dark skin tone",0,0,
+256,256,135,B,1F44F,u1F44F.0,"clapping hands",0,0,
+
+PAIRS (0)
+low,high,low_unicode,low_name,high_unicode,high_name
+
+UNPAIRED (256)
+draw_order,pair_n,side,unicode,name
+1,8,A,1F443,"nose"
+2,8,B,1F468-1F3FC-200D-2696-FE0F,"man judge: medium-light skin tone"
+3,9,A,1F645-1F3FC-200D-2640-FE0F,"woman gesturing NO: medium-light skin tone"
+4,9,B,1F9D1-1F3FB-200D-1F692,"firefighter: light skin tone"
+5,10,A,1F646-1F3FB-200D-2642-FE0F,"man gesturing OK: light skin tone"
+6,10,B,1F468-1F3FB-200D-1F9AF,"man with white cane: light skin tone"
+7,11,A,1F646-1F3FE-200D-2640-FE0F,"woman gesturing OK: medium-dark skin tone"
+8,11,B,1F64B-1F3FE,"person raising hand: medium-dark skin tone"
+9,12,A,1F9D1-1F3FC-200D-1F430-200D-1F9D1-1F3FE,"people with bunny ears: medium-light skin tone, medium-dark skin tone"
+10,12,B,1F3CB-1F3FD-200D-2640-FE0F,"woman lifting weights: medium skin tone"
+11,13,A,261D-1F3FF,"index pointing up: dark skin tone"
+12,13,B,1F6B5-1F3FB,"person mountain biking: light skin tone"
+13,14,A,1F468-1F3FE-200D-1F9B2,"man: medium-dark skin tone, bald"
+14,14,B,1F6B6-1F3FF-200D-2640-FE0F-200D-27A1-FE0F,"woman walking: dark skin tone, facing right"
+15,15,A,1F475,"old woman"
+16,15,B,1F478-1F3FB,"princess: light skin tone"
+17,16,A,1F469-1F3FC-200D-2696-FE0F,"woman judge: medium-light skin tone"
+18,16,B,1F448-1F3FB,"backhand index pointing left: light skin tone"
+19,17,A,1F44B-1F3FE,"waving hand: medium-dark skin tone"
+20,17,B,1F487-1F3FC-200D-2640-FE0F,"woman getting haircut: medium-light skin tone"
+21,18,A,1F9B6-1F3FE,"foot: medium-dark skin tone"
+22,18,B,1F9D1-1F3FF-200D-1F9B0,"person: dark skin tone, red hair"
+23,19,A,1F468-1F3FE-200D-2695-FE0F,"man health worker: medium-dark skin tone"
+24,19,B,1F9DB,"vampire"
+25,20,A,1F64E-200D-2642-FE0F,"man pouting"
+26,20,B,1F64E-1F3FE,"person pouting: medium-dark skin tone"
+27,21,A,1F469-200D-1F527,"woman mechanic"
+28,21,B,1F4A4,"ZZZ"
+29,22,A,1F595,"middle finger"
+30,22,B,26F9-1F3FB-FE0F-200D-2640-FE0F,"u26F9.1.W"
+31,23,A,1F6B6-1F3FD-200D-2642-FE0F-200D-27A1-FE0F,"man walking: medium skin tone, facing right"
+32,23,B,1F926-1F3FC-200D-2640-FE0F,"woman facepalming: medium-light skin tone"
+33,24,A,1F64D-200D-2642-FE0F,"man frowning"
+34,24,B,1F44D-1F3FC,"thumbs up: medium-light skin tone"
+35,25,A,1F9CF-1F3FE-200D-2642-FE0F,"deaf man: medium-dark skin tone"
+36,25,B,1F9D1-1F3FF-200D-1F3EB,"teacher: dark skin tone"
+37,26,A,1F9D1-1F3FE-200D-1F4BB,"technologist: medium-dark skin tone"
+38,26,B,2753,"red question mark"
+39,27,A,1F469-1F3FF-200D-1F4BC,"woman office worker: dark skin tone"
+40,27,B,1F9D1-1F3FC-200D-2695-FE0F,"health worker: medium-light skin tone"
+41,28,A,1F9D7-1F3FF-200D-2640-FE0F,"woman climbing: dark skin tone"
+42,28,B,1F469-200D-1F692,"woman firefighter"
+43,29,A,270A-1F3FC,"raised fist: medium-light skin tone"
+44,29,B,1F9D1-1F3FF-200D-1F9BD,"person in manual wheelchair: dark skin tone"
+45,30,A,1F9DD-1F3FD-200D-2642-FE0F,"man elf: medium skin tone"
+46,30,B,1F487-200D-2642-FE0F,"man getting haircut"
+47,31,A,1FAF5-1F3FD,"index pointing at the viewer: medium skin tone"
+48,31,B,1F511,"key"
+49,32,A,1F937-1F3FD,"person shrugging: medium skin tone"
+50,32,B,1F609,"winking face"
+51,33,A,1F575-1F3FF-200D-2640-FE0F,"woman detective: dark skin tone"
+52,33,B,1F468-1F3FF-200D-1F430-200D-1F468-1F3FE,"men with bunny ears: dark skin tone, medium-dark skin tone"
+53,34,A,1F385-1F3FB,"Santa Claus: light skin tone"
+54,34,B,1F918,"sign of the horns"
+55,35,A,1F470-1F3FB-200D-2640-FE0F,"woman with veil: light skin tone"
+56,35,B,1F645-1F3FE-200D-2642-FE0F,"man gesturing NO: medium-dark skin tone"
+57,36,A,1F926-1F3FE,"person facepalming: medium-dark skin tone"
+58,36,B,1F6B6-1F3FD-200D-27A1-FE0F,"person walking: medium skin tone, facing right"
+59,37,A,1F471-1F3FC-200D-2640-FE0F,"woman: medium-light skin tone, blond hair"
+60,37,B,1F9D6-200D-2642-FE0F,"man in steamy room"
+61,38,A,1F469-1F3FB-200D-1F9AF-200D-27A1-FE0F,"woman with white cane: light skin tone, facing right"
+62,38,B,1F934-1F3FD,"prince: medium skin tone"
+63,39,A,1F3CB-1F3FE,"person lifting weights: medium-dark skin tone"
+64,39,B,1F90C-1F3FE,"pinched fingers: medium-dark skin tone"
+65,40,A,1F468-200D-1F680,"man astronaut"
+66,40,B,1F619,"kissing face with smiling eyes"
+67,41,A,1F469-1F3FE-200D-1F373,"woman cook: medium-dark skin tone"
+68,41,B,1F468-1F3FC-200D-1F3EB,"man teacher: medium-light skin tone"
+69,42,A,270C-1F3FF,"victory hand: dark skin tone"
+70,42,B,1F469-1F3FC-200D-1F52C,"woman scientist: medium-light skin tone"
+71,43,A,1F596-1F3FE,"vulcan salute: medium-dark skin tone"
+72,43,B,1F468-1F3FC-200D-1F3A8,"man artist: medium-light skin tone"
+73,44,A,1F487,"person getting haircut"
+74,44,B,1F44C-1F3FE,"OK hand: medium-dark skin tone"
+75,45,A,1F6A3-1F3FB,"person rowing boat: light skin tone"
+76,45,B,1F9B8-1F3FC,"superhero: medium-light skin tone"
+77,46,A,1F9DC-1F3FE-200D-2640-FE0F,"mermaid: medium-dark skin tone"
+78,46,B,26F9-1F3FC-FE0F,"person bouncing ball: medium-light skin tone"
+79,47,A,1FAC3-1F3FB,"pregnant man: light skin tone"
+80,47,B,1F468-1F3FE-200D-1F33E,"man farmer: medium-dark skin tone"
+81,48,A,1FAE1,"saluting face"
+82,48,B,1F9D6-1F3FB,"person in steamy room: light skin tone"
+83,49,A,1F930-1F3FC,"pregnant woman: medium-light skin tone"
+84,49,B,1FAF3,"palm down hand"
+85,50,A,1F6A3-1F3FC-200D-2640-FE0F,"woman rowing boat: medium-light skin tone"
+86,50,B,1F9D1-1F3FE-200D-1F393,"student: medium-dark skin tone"
+87,51,A,1F468-1F3FB-200D-1F9B3,"man: light skin tone, white hair"
+88,51,B,1F9DE-200D-2640-FE0F,"woman genie"
+89,52,A,1F46E-1F3FD,"police officer: medium skin tone"
+90,52,B,26A0-FE0F,"warning"
+91,53,A,1F3C3-1F3FD,"person running: medium skin tone"
+92,53,B,1F62A,"sleepy face"
+93,54,A,1F469-1F3FD-200D-1F9BD-200D-27A1-FE0F,"woman in manual wheelchair: medium skin tone, facing right"
+94,54,B,1F471-1F3FF-200D-2642-FE0F,"man: dark skin tone, blond hair"
+95,55,A,2764-FE0F-200D-1FA79,"mending heart"
+96,55,B,1F9E9,"puzzle piece"
+97,56,A,1F469-1F3FC-200D-1F393,"woman student: medium-light skin tone"
+98,56,B,1F931-1F3FC,"breast-feeding: medium-light skin tone"
+99,57,A,1F3CC-1F3FC,"person golfing: medium-light skin tone"
+100,57,B,1F477-1F3FF-200D-2642-FE0F,"man construction worker: dark skin tone"
+101,58,A,1F9DE,"genie"
+102,58,B,1F933-1F3FC,"selfie: medium-light skin tone"
+103,59,A,1F9CD-1F3FC,"person standing: medium-light skin tone"
+104,59,B,1F647-1F3FD,"person bowing: medium skin tone"
+105,60,A,1F9D2-1F3FF,"child: dark skin tone"
+106,60,B,1F469-1F3FB-200D-2695-FE0F,"woman health worker: light skin tone"
+107,61,A,1F470-1F3FE-200D-2642-FE0F,"man with veil: medium-dark skin tone"
+108,61,B,1F473,"person wearing turban"
+109,62,A,1F6A3-200D-2642-FE0F,"man rowing boat"
+110,62,B,1F6B4-1F3FB-200D-2640-FE0F,"woman biking: light skin tone"
+111,63,A,1F469-1F3FE-200D-1F9BC-200D-27A1-FE0F,"woman in motorized wheelchair: medium-dark skin tone, facing right"
+112,63,B,1F486-200D-2640-FE0F,"woman getting massage"
+113,64,A,1F647-1F3FD-200D-2640-FE0F,"woman bowing: medium skin tone"
+114,64,B,1F468-1F3FC-200D-1F37C,"man feeding baby: medium-light skin tone"
+115,65,A,1F632,"astonished face"
+116,65,B,1F91E-1F3FF,"crossed fingers: dark skin tone"
+117,66,A,1F3CA-1F3FD-200D-2640-FE0F,"woman swimming: medium skin tone"
+118,66,B,1F9DD-1F3FE,"elf: medium-dark skin tone"
+119,67,A,1F91C-1F3FB,"right-facing fist: light skin tone"
+120,67,B,1F468-1F3FE-200D-1F52C,"man scientist: medium-dark skin tone"
+121,68,A,1F483-1F3FF,"woman dancing: dark skin tone"
+122,68,B,1F92E,"face vomiting"
+123,69,A,1F47F,"angry face with horns"
+124,69,B,1F62F,"hushed face"
+125,70,A,1F64C-1F3FF,"raising hands: dark skin tone"
+126,70,B,1F9D1-1F3FB-200D-1F9BD-200D-27A1-FE0F,"person in manual wheelchair: light skin tone, facing right"
+127,71,A,1F9D4-1F3FF,"person: dark skin tone, beard"
+128,71,B,1F932-1F3FB,"palms up together: light skin tone"
+129,72,A,1F3CB-200D-2642-FE0F,"u1F3CB.0.M"
+130,72,B,1F9B9-1F3FE-200D-2640-FE0F,"woman supervillain: medium-dark skin tone"
+131,73,A,1F6B6-1F3FE-200D-2640-FE0F,"woman walking: medium-dark skin tone"
+132,73,B,1F3C3-1F3FB-200D-27A1-FE0F,"person running: light skin tone, facing right"
+133,74,A,1F9CE-200D-2642-FE0F-200D-27A1-FE0F,"man kneeling: facing right"
+134,74,B,1F9DC-1F3FE,"merperson: medium-dark skin tone"
+135,75,A,1F3CC-1F3FB-200D-2642-FE0F,"man golfing: light skin tone"
+136,75,B,1F469-200D-1F3A4,"woman singer"
+137,76,A,1F9CE-1F3FC-200D-2640-FE0F-200D-27A1-FE0F,"woman kneeling: medium-light skin tone, facing right"
+138,76,B,1F64B-1F3FC-200D-2640-FE0F,"woman raising hand: medium-light skin tone"
+139,77,A,1F486-1F3FD-200D-2642-FE0F,"man getting massage: medium skin tone"
+140,77,B,1F9D1-1F3FF-200D-1F4BC,"office worker: dark skin tone"
+141,78,A,270D,"writing hand"
+142,78,B,1F9D9-200D-2642-FE0F,"man mage"
+143,79,A,1F473-200D-2640-FE0F,"woman wearing turban"
+144,79,B,1F628,"fearful face"
+145,80,A,1F446-1F3FF,"backhand index pointing up: dark skin tone"
+146,80,B,1F4AA-1F3FB,"flexed biceps: light skin tone"
+147,81,A,1FAF2-1F3FB,"leftwards hand: light skin tone"
+148,81,B,1F575-1F3FB,"detective: light skin tone"
+149,82,A,1F90F-1F3FB,"pinching hand: light skin tone"
+150,82,B,1F469-1F3FD-200D-1F9B3,"woman: medium skin tone, white hair"
+151,83,A,1F6B6-1F3FC-200D-2642-FE0F,"man walking: medium-light skin tone"
+152,83,B,1F469-1F3FC-200D-1F37C,"woman feeding baby: medium-light skin tone"
+153,84,A,1F469-1F3FF-200D-1F3ED,"woman factory worker: dark skin tone"
+154,84,B,1F47C,"baby angel"
+155,85,A,1F61E,"disappointed face"
+156,85,B,1F471-1F3FE,"person: medium-dark skin tone, blond hair"
+157,86,A,1F642,"slightly smiling face"
+158,86,B,1F469-1F3FF-200D-1F9BC,"woman in motorized wheelchair: dark skin tone"
+159,87,A,1F469-1F3FE,"woman: medium-dark skin tone"
+160,87,B,1F442-1F3FF,"ear: dark skin tone"
+161,88,A,1F63A,"grinning cat"
+162,88,B,1F4A1,"light bulb"
+163,89,A,1F9D1-1F3FB-200D-1F3A4,"singer: light skin tone"
+164,89,B,1F935-1F3FE-200D-2642-FE0F,"man in tuxedo: medium-dark skin tone"
+165,90,A,1F3C3-1F3FF-200D-2642-FE0F-200D-27A1-FE0F,"man running: dark skin tone, facing right"
+166,90,B,1F482-1F3FC-200D-2640-FE0F,"woman guard: medium-light skin tone"
+167,91,A,1F3CC-1F3FF-200D-2640-FE0F,"woman golfing: dark skin tone"
+168,91,B,1FA99,"coin"
+169,92,A,1FAC4-1F3FC,"pregnant person: medium-light skin tone"
+170,92,B,1F469-1F3FB-200D-1F33E,"woman farmer: light skin tone"
+171,93,A,2639,"frowning face"
+172,93,B,1F9B5,"leg"
+173,94,A,1F9D1-1F3FB-200D-1F527,"mechanic: light skin tone"
+174,94,B,1F64D-1F3FC-200D-2640-FE0F,"woman frowning: medium-light skin tone"
+175,95,A,1F9BB-1F3FE,"ear with hearing aid: medium-dark skin tone"
+176,95,B,1F468-1F3FB-200D-1F9AF-200D-27A1-FE0F,"man with white cane: light skin tone, facing right"
+177,96,A,1F477-1F3FF-200D-2640-FE0F,"woman construction worker: dark skin tone"
+178,96,B,1FAE8,"shaking face"
+179,97,A,1F91F-1F3FB,"love-you gesture: light skin tone"
+180,97,B,1FAF4-1F3FF,"palm up hand: dark skin tone"
+181,98,A,1F9DE-200D-2642-FE0F,"man genie"
+182,98,B,1F64F-1F3FB,"folded hands: light skin tone"
+183,99,A,1F937-1F3FB-200D-2642-FE0F,"man shrugging: light skin tone"
+184,99,B,1F9D1-1F3FE-200D-2696-FE0F,"judge: medium-dark skin tone"
+185,100,A,1FAF8,"rightwards pushing hand"
+186,100,B,1F9D1-1F3FB-200D-1F9B1,"person: light skin tone, curly hair"
+187,101,A,1F574-1F3FE,"person in suit levitating: medium-dark skin tone"
+188,101,B,1F466-1F3FE,"boy: medium-dark skin tone"
+189,102,A,2764-FE0F,"red heart"
+190,102,B,1F9CF-1F3FE,"deaf person: medium-dark skin tone"
+191,103,A,2620-FE0F,"skull and crossbones"
+192,103,B,1F645-1F3FC,"person gesturing NO: medium-light skin tone"
+193,104,A,1F919-1F3FD,"call me hand: medium skin tone"
+194,104,B,1F497,"growing heart"
+195,105,A,1F468-1F3FB-200D-1F9BC-200D-27A1-FE0F,"man in motorized wheelchair: light skin tone, facing right"
+196,105,B,1F9D1-1F3FB-200D-1FA70,"ballet dancer: light skin tone"
+197,106,A,1F9D1-1F3FE,"person: medium-dark skin tone"
+198,106,B,1F9D1-1F3FB-200D-1F373,"cook: light skin tone"
+199,107,A,1F469-1F3FC-200D-1F9B1,"woman: medium-light skin tone, curly hair"
+200,107,B,1F3CA-1F3FD-200D-2642-FE0F,"man swimming: medium skin tone"
+201,108,A,1F9D9-1F3FF,"mage: dark skin tone"
+202,108,B,1FAF7-1F3FE,"leftwards pushing hand: medium-dark skin tone"
+203,109,A,1F6B4-1F3FB,"person biking: light skin tone"
+204,109,B,1F590-1F3FE,"hand with fingers splayed: medium-dark skin tone"
+205,110,A,1F3CA-1F3FD,"person swimming: medium skin tone"
+206,110,B,1F482-1F3FB-200D-2642-FE0F,"man guard: light skin tone"
+207,111,A,1F468-200D-1F3A4,"man singer"
+208,111,B,1FAF6-1F3FC,"heart hands: medium-light skin tone"
+209,112,A,1F9B9-1F3FC-200D-2642-FE0F,"man supervillain: medium-light skin tone"
+210,112,B,1F513,"unlocked"
+211,113,A,1F472-1F3FD,"person with skullcap: medium skin tone"
+212,113,B,1F974,"woozy face"
+213,114,A,1F449-1F3FC,"backhand index pointing right: medium-light skin tone"
+214,114,B,1F9DF-200D-2640-FE0F,"woman zombie"
+215,115,A,1F469-1F3FF-200D-2708-FE0F,"woman pilot: dark skin tone"
+216,115,B,1FAF1-1F3FF,"rightwards hand: dark skin tone"
+217,116,A,1F468-1F3FE-200D-2708-FE0F,"man pilot: medium-dark skin tone"
+218,116,B,1F620,"angry face"
+219,117,A,1F64B-1F3FF-200D-2642-FE0F,"man raising hand: dark skin tone"
+220,117,B,1F9EE,"abacus"
+221,118,A,1F639,"cat with tears of joy"
+222,118,B,1F575-1F3FE-200D-2642-FE0F,"man detective: medium-dark skin tone"
+223,119,A,1F614,"pensive face"
+224,119,B,1F608,"smiling face with horns"
+225,120,A,1F9CE-1F3FF-200D-2642-FE0F,"man kneeling: dark skin tone"
+226,120,B,1F5A4,"black heart"
+227,121,A,1F64D-1F3FC,"person frowning: medium-light skin tone"
+228,121,B,1F9DB-1F3FB-200D-2642-FE0F,"man vampire: light skin tone"
+229,122,A,1F481,"person tipping hand"
+230,122,B,1F9B8-200D-2642-FE0F,"man superhero"
+231,123,A,1F9D1-200D-1F33E,"farmer"
+232,123,B,1FAEA,"distorted face"
+233,124,A,1F4AD,"thought balloon"
+234,124,B,1F926-1F3FD-200D-2642-FE0F,"man facepalming: medium skin tone"
+235,125,A,1FAF1-1F3FE-200D-1FAF2-1F3FD,"handshake: medium-dark skin tone, medium skin tone"
+236,125,B,1F477-1F3FE,"construction worker: medium-dark skin tone"
+237,126,A,1F979,"face holding back tears"
+238,126,B,1F64A,"speak-no-evil monkey"
+239,127,A,1F468-1F3FE-200D-1F373,"man cook: medium-dark skin tone"
+240,127,B,1F3C3-1F3FC-200D-2640-FE0F-200D-27A1-FE0F,"woman running: medium-light skin tone, facing right"
+241,128,A,1F485,"nail polish"
+242,128,B,1F9D7-1F3FD-200D-2642-FE0F,"man climbing: medium skin tone"
+243,129,A,1F441,"eye"
+244,129,B,1F469-1F3FC-200D-1F430-200D-1F469-1F3FD,"women with bunny ears: medium-light skin tone, medium skin tone"
+245,130,A,1F935,"person in tuxedo"
+246,130,B,1F6B6-1F3FF,"person walking: dark skin tone"
+247,131,A,1F64E-1F3FB-200D-2640-FE0F,"woman pouting: light skin tone"
+248,131,B,1FAC5-1F3FF,"person with crown: dark skin tone"
+249,132,A,1F928,"face with raised eyebrow"
+250,132,B,1F49D,"heart with ribbon"
+251,133,A,1F977,"ninja"
+252,133,B,1F9DD-1F3FD-200D-2640-FE0F,"woman elf: medium skin tone"
+253,134,A,1F91B,"left-facing fist"
+254,134,B,1F9CD-1F3FD-200D-2640-FE0F,"woman standing: medium skin tone"
+255,135,A,1F468-1F3FE-200D-1F527,"man mechanic: medium-dark skin tone"
+256,135,B,1F44F,"clapping hands"
